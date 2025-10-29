@@ -1,0 +1,6 @@
+@ASP_HW17_HostAddress = http://localhost:5104
+
+GET {{ASP_HW17_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
